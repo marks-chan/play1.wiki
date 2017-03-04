@@ -29,7 +29,7 @@
     * 下载
     * 打印输出，说明没有下载到的依赖
     * 安装
-    play modules    ： 生成modules/模块名称 对应的目录，清空里面的文件，将module代码（解压）拷贝过去（使用trim配置，还可以把tmp等目录删除）
+    play modules    ： 生成modules/模块名称 对应的目录，清空里面的文件，将module代码（解压）拷贝过去（使用trim配置，还可以把tmp、documentation、test、sample、src这5个目录删除）
     jar：source类型，copy到tmp/lib-src；jar，copy到lib目录
 
     
